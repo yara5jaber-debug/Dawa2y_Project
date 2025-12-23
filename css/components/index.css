@@ -1,0 +1,24 @@
+/* بعض التعديلات الخاصة بالصفحة الرئيسية */
+.container.text-center h2 {
+  color: var(--gold-dark);
+  font-weight: 700;
+}
+
+.container.text-center p {
+  color: #555;
+  font-size: 1rem;
+}
+
+.pharmacy-card .name {
+  font-size: 1.3rem;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.pharmacy-card .address,
+.pharmacy-card .hours,
+.pharmacy-card .phone {
+  font-size: 0.95rem;
+  color: #666;
+  margin-bottom: 5px;
+}

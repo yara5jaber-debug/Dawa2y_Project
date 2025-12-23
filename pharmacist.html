@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/all.min.css">
+    <link rel="stylesheet" href="../css/components/style.css">
+    <link rel="stylesheet" href="css/components/pharmacist.css">
+
+    <title>إضافة صيدلية ودواء</title>
+</head>
+<body>
+<div class="container">
+
+
+  <!--   بيانات الصيدلية     -->
+
+
+  <h2 class="title">📌 بيانات الصيدلية</h2>
+
+  <div class="form-grid">
+
+    <div>
+      <label>اسم الصيدلية:</label>
+      <input type="text" id="ph_name" placeholder="صيدلية الكنز">
+    </div>
+
+    <div>
+      <label>اسم الصيدلاني:</label>
+      <input type="text" id="ph_owner" placeholder="أحمد محمد">
+    </div>
+
+    <div>
+      <label>رقم الصيدلية:</label>
+      <input type="text" id="ph_phone" placeholder="059 000 0000">
+    </div>
+
+    <div>
+      <label>ساعات العمل:</label>
+      <input type="text" id="ph_time" placeholder="9am - 9pm">
+    </div>
+
+    <div>
+      <label>موقع الصيدلية:</label>
+      <input type="text" id="ph_location" placeholder="غزة - بجوار مسجد الكنز">
+    </div>
+
+  </div>
+  <div class="save-btn-wrapper">
+    <button class="save-btn" onclick="saveData()">
+     🔒 حفظ البيانات
+    </button>
+  </div>
+
+
+
+
+  <!--   إضافة الأدوية     -->
+
+
+  <h2 class="title">💊 إضافة دواء جديد</h2>
+
+  <div class="form-grid">
+
+    <div>
+      <label>الاسم التجاري:</label>
+      <input type="text" id="med_trade" placeholder="باراسيتامول">
+    </div>
+
+    <div>
+      <label>الاسم العلمي:</label>
+      <input type="text" id="med_sci" placeholder="أسيتامينوفين">
+    </div>
+
+    <div>
+      <label>الكمية:</label>
+      <input type="number" id="med_qty" placeholder="200">
+    </div>
+
+    <div>
+      <label>التصنيف:</label>
+      <input type="text" id="med_cat" placeholder="مسكنات">
+    </div>
+
+    <div>
+      <label>السعر:</label>
+      <input type="text" id="med_price" placeholder="10 شيكل">
+    </div>
+
+  </div>
+
+  <button class="btn" onclick="addMed()">+ إضافة الدواء</button>
+
+
+  <!--   جدول عرض الأدوية         -->
+ 
+
+  <table id="medTable">
+    <thead>
+      <tr>
+        <th>الاسم التجاري</th>
+        <th>الاسم العلمي</th>
+        <th>الكمية</th>
+        <th>التصنيف</th>
+        <th>السعر</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+</div>
+
+<script src="js/pharmacist.js"></script>
+</body>
+</html>

@@ -1,0 +1,217 @@
+:root {
+    /* الألوان الأساسية */
+    --primary-gold: #D4AF37; /* ذهبي أساسي */
+    --secondary-gold: #C9A227; /* ذهبي داكن للتأثيرات */
+    --text-dark: #2c3e50; /* لون نص داكن احترافي */
+    --bg-light: #f8f9fa; /* خلفية فاتحة */
+    --white: #ffffff;
+}
+
+/* ------------------ Base and Typography ------------------ */
+
+body {
+    font-family: 'Inter', sans-serif; /* استخدام خط حديث */
+    background-color: var(--bg-light);
+    color: var(--text-dark);
+    line-height: 1.6;
+    direction: rtl; /* ضمان الاتجاه من اليمين لليسار */
+}
+
+h1, h2, h3, h4 {
+    font-weight: 700;
+    color: var(--text-dark);
+}
+
+/* ------------------ Navbar ------------------ */
+
+.navbar {
+    border-bottom: 3px solid var(--primary-gold);
+    background-color: var(--white) !important;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: var(--text-dark);
+    transition: color 0.3s;
+}
+
+.logo:hover {
+    color: var(--primary-gold);
+}
+
+.lang-btn {
+    color: var(--primary-gold);
+    border: 2px solid var(--primary-gold);
+    border-radius: 8px;
+    padding: 0.4rem 1.2rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    background-color: transparent;
+}
+
+.lang-btn:hover {
+    background-color: var(--primary-gold);
+    color: var(--white);
+    box-shadow: 0 4px 10px rgba(212, 175, 55, 0.3);
+    transform: translateY(-2px);
+}
+
+/* ------------------ Hero Section ------------------ */
+
+.hero-section {
+    /* تم استبدال الصورة بهذا التدرج اللوني */
+    background: linear-gradient(135deg, var(--primary-gold), var(--secondary-gold), #fff0c9); 
+    
+    height: 40vh; /* ارتفاع جيد */
+    color: var(--white); /* يجعل النص أبيض ليتناسب مع الخلفية الداكنة نسبياً */
+    text-align: center;
+    margin-bottom: 3rem;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    overflow: hidden;
+}
+
+ٍٍ
+.hero-title {
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+}
+
+.hero-subtitle {
+    font-size: 1.2rem;
+    font-weight: 300;
+    color: #e0e0e0;
+}
+
+/* ------------------ Info Boxes (Cards) ------------------ */
+
+.box {
+    background-color: var(--white);
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    height: 100%; /* ضمان ارتفاع متساوٍ */
+    display: flex;
+    flex-direction: column;
+}
+
+.box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(212, 175, 55, 0.2);
+}
+
+.box h3 {
+    font-size: 1.25rem;
+    color: var(--primary-gold);
+    margin-bottom: 0.75rem;
+    display: flex;
+    align-items: center;
+}
+
+.box h3 i {
+    margin-left: 10px;
+    font-size: 1.5rem;
+}
+
+.box p {
+    color: #555;
+    font-size: 1rem;
+    margin-bottom: 1rem;
+    flex-grow: 1; /* يدفع الزر للأسفل */
+}
+
+/* Call/WhatsApp Button Style */
+.gold-btn {
+    display: block;
+    padding: 0.6rem 1rem;
+    border-radius: 8px;
+    text-align: center;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    
+    /* تدرج لوني احترافي */
+    background: linear-gradient(135deg, var(--primary-gold), var(--secondary-gold));
+    color: var(--white);
+    border: none;
+}
+
+.gold-btn:hover {
+    box-shadow: 0 4px 15px rgba(212, 175, 55, 0.4);
+    transform: scale(1.02);
+    opacity: 0.9;
+}
+
+/* ------------------ About and Location Boxes ------------------ */
+
+.about-box,
+.location-box {
+    background-color: var(--white);
+    border-radius: 12px;
+    padding: 2rem;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.about-box h3,
+.location-box h3 {
+    border-bottom: 2px solid var(--secondary-gold);
+    padding-bottom: 0.5rem;
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+}
+
+.location-box {
+    border-right: 5px solid var(--primary-gold); /* شريط جانبي مميز */
+    margin-top: 2.5rem !important;
+}
+
+.location-box h3 {
+    color: var(--primary-gold);
+}
+
+.location-box h3 i {
+    margin-left: 10px;
+}
+
+.about-box p,
+.location-box p {
+    color: #555;
+}
+
+/* ------------------ Footer ------------------ */
+
+.footer {
+    background: linear-gradient(135deg, var(--primary-gold), var(--secondary-gold), #fff0c9); 
+    color: #0e0c0c;
+    margin-top: 4rem;
+    border-top: 5px solid var(--primary-gold);
+}
+
+.footer p {
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+/* ------------------ Responsive Adjustments ------------------ */
+
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 2rem;
+    }
+
+    .hero-subtitle {
+        font-size: 1rem;
+    }
+
+    .box {
+        padding: 1.25rem;
+    }
+
+    .about-box,
+    .location-box {
+        padding: 1.5rem;
+    }
+}

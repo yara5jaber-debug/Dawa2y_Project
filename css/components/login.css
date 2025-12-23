@@ -1,0 +1,146 @@
+:root {
+  --gold: #D4AF37;
+  --gold-dark: #C9A227;
+}
+
+
+/* خلفية ناعمة */
+body {
+  background: linear-gradient(to bottom right, #ffffff, #f8f8f8);
+  font-family: 'Arial', sans-serif;
+  direction: rtl;
+  text-align: center;
+}
+
+/* صندوق تسجيل الدخول */
+.login-box {
+  width: 450px;
+  max-width: 90%;
+  margin: 100px auto;
+  padding: 40px;
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 6px 18px rgba(212, 175, 55, 0.25); /* ظل ذهبي ناعم */
+}
+
+/* العنوان */
+.login-box h2 {
+  margin-bottom: 25px;
+  color: #4a4a4a;
+  font-weight: bold;
+}
+
+
+.role-selector {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 25px;
+}
+
+.role-selector a.role {
+  flex: 1;
+  margin: 0 5px;
+  padding: 12px;
+  background-color: #ffffff; 
+  border-radius: 10px;
+  text-decoration: none;
+  color: #444;
+  font-weight: bold;
+  transition: all 0.3s ease, transform 0.3s ease;
+  border: 1px solid #ddd;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px; 
+}
+
+
+/* hover */
+.role-selector a.role:hover {
+  background-color: #fff8dc; 
+  transform: scale(1.05);
+  box-shadow: 0 3px 10px rgba(212, 175, 55, 0.25);
+  cursor: pointer;
+}
+
+
+
+
+/* اللابل */
+.input-label {
+  display: block;
+  text-align: right;
+  font-weight: bold;
+  color: #444;
+  margin-bottom: 6px;
+  margin-top: 12px;
+  font-size: 0.95rem;
+  transition: 0.3s;
+}
+
+/* تأثير جميل عند مرور الماوس */
+.input-label:hover {
+  color: var(--gold-dark);
+}
+
+
+/* الحقول */
+form input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 18px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  background-color: #ffffff;
+}
+
+/* Hover */
+form input:hover {
+  border-color: var(--gold-dark);
+  box-shadow: 0 0 10px rgba(212, 175, 55, 0.25);
+}
+
+/* Focus */
+form input:focus {
+  border-color: var(--gold);
+  box-shadow: 0 0 12px rgba(212, 175, 55, 0.4);
+}
+
+
+/* زر الدخول */
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: var(--gold);
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-size: 1.1rem;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.login-btn:hover {
+  background-color: var(--gold-dark);
+  box-shadow: 0 4px 12px rgba(212, 175, 55, 0.45);
+}
+
+/* تسجيل حساب */
+.register-text {
+  margin-top: 18px;
+  color: #666;
+  font-size: 0.95rem;
+}
+
+.register-text a {
+  color: var(--gold-dark);
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.register-text a:hover {
+  color: var(--gold);
+}
+

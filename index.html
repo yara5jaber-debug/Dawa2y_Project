@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/components/style.css">
+    <title>دوائي</title>
+</head>
+
+<body>
+   
+  <nav class="navbar navbar-light bg-white shadow-sm px-4 d-flex justify-content-between">
+    <span class="navbar-brand mb-0 h1 custom-logo">Dawa2y</span>
+    <div class="d-flex gap-2">
+      <a href="login.html" class="btn btn-outline-primary">تسجيل الدخول</a>
+    
+    </div>
+  </nav>
+
+    <div class="container text-center py-5">
+    <h2 class="mb-3 fade-in ">ابحث عن دوائك في أقرب صيدلية</h2>
+    <p class="mb-4 fade-in delay-1">نساعدك في إيجاد الدواء الذي تحتاجه بسرعة وسهولة</p>
+
+      <div class="input-group mb-4 w-75 mx-auto fade-in delay-2">
+      <input type="text" class="form-control" placeholder="ادخل اسم الدواء...">
+      <button class="btn rounded-pill btn-primary" type="button">
+      <i class="bi bi-search">ابحث</i>
+      </button>
+    </div>
+
+        <div class="row justify-content-center">
+      <div class="col-md-3 mb-3">
+        <div class="stat-box fade-in delay-3">+5,000 دواء متوفر</div>
+      </div>
+      <div class="col-md-3 mb-3">
+        <div class="stat-box fade-in delay-3">+50 صيدلية متاحة</div>
+        </div>
+      <div class="col-md-3 mb-3">
+        <div class="stat-box fade-in delay-3">+200 طلب يومي</div>
+      </div>
+    </div>
+  </div>
+
+
+<div class="container py-5"> 
+    <h2 class="section-title text-center mb-5">الصيدليات المتاحة</h2> 
+    <div class="row justify-content-center g-4" id="pharmacyCardsContainer"> 
+        
+        <div class="col-md-6 pharmacy-card-item fade-in delay-4" data-name="صيدلية الكنز"> 
+            <div class="pharmacy-card p-4 rounded"> 
+                <span class="status">متوفر</span> 
+                <h3 class="name">صيدلية الكنز</h3> 
+                <p class="address">حي الرمال، غزة</p> 
+                <p class="hours">8:00 ص • 22 ساعة</p>
+                <p class="phone">+970 8 282 1234</p> 
+                <a href="تفاصيل الصيدلية .html" class="directions-btn btn w-100" >التفاصيل</a>
+            </div> 
+        </div> 
+
+        <div class="col-md-6 pharmacy-card-item fade-in delay-4" data-name="صيدلية القصواء"> 
+            <div class="pharmacy-card p-4 rounded"> 
+                <span class="status">متوفر</span> 
+                <h3 class="name">صيدلية القصواء</h3> 
+                <p class="address">غزة - الرمال</p>
+                <p class="hours">9:00 ص • 20 ساعة</p>
+                <p class="phone">+970 599 123 456</p> 
+                <a href="تفاصيل الصيدلية 2.html" class="directions-btn btn w-100" >التفاصيل</a>
+            </div> 
+        </div> 
+
+        <div class="col-md-6 pharmacy-card-item fade-in delay-4" data-name="صيدلية مسلم"> 
+            <div class="pharmacy-card p-4 rounded"> 
+                <span class="status">غير متوفر</span> 
+                <h3 class="name">صيدلية مسلم</h3> 
+                <p class="address">غزة-مفترق السرايا</p>
+                <p class="hours">9:00 ص • 12 ساعة</p>
+                <p class="phone">+970 566 660 005</p> 
+                <a href="تفاصيل الصيدلية  3.html" class="directions-btn btn w-100" >التفاصيل</a> 
+            </div> 
+        </div> 
+
+        <div class="col-md-6 pharmacy-card-item fade-in delay-4" data-name="صيدلية ابو الريش "> 
+            <div class="pharmacy-card p-4 rounded"> 
+                <span class="status">متوفر</span> 
+                <h3 class="name">صيدلية ابو الريش </h3> 
+                 <p class="address">-النصيرات</p>
+                 <p class="hours">8:00 ص • 24 ساعة</p>
+                 <p class="phone">+970598981071</p> 
+                <a href="تفاصيل الصيدلية  4.html" class="directions-btn btn w-100" >التفاصيل</a> 
+            </div> 
+        </div> 
+
+    </div> 
+</div>
+
+
+<footer class="footer py-4 mt-5">
+  <div class="container text-center">
+    <p class="mb-2">&copy; 2025 دوائي - جميع الحقوق محفوظة</p>
+    <div class="footer-links">
+      <a href="#" class="me-3">الصفحة الرئيسية</a>
+      <a href="#" class="me-3">عن دوائي</a>
+      <a href="#">اتصل بنا</a>
+    </div>
+  </div>
+</footer>
+
+
+<script src="js/bootstrap.bundle.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
